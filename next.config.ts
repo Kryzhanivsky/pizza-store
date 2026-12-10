@@ -10,6 +10,9 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  images: {
+    remotePatterns: [new URL("https://commons.wikimedia.org/wiki/Special:FilePath/**?width=600")],
+  },
 };
 
 export default nextConfig;
